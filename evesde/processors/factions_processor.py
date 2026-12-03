@@ -147,10 +147,17 @@ class FactionsProcessor:
                 ko_short_description TEXT,
                 ru_short_description TEXT,
                 zh_short_description TEXT,
-                iconName TEXT
+                iconName TEXT,
+                corporation_id INTEGER,
+                solar_system_id INTEGER
             )
         ''')
     
+        columns = {row[1] for row in cursor.execute('PRAGMA table_info(factions)')}
+        for column in ('corporation_id', 'solar_system_id'):
+            if column not in columns:
+                cursor.execute(f'ALTER TABLE factions ADD COLUMN {column} INTEGER')
+
     def process_factions_to_db(self, cursor: sqlite3.Cursor, lang: str = 'en'):
         """处理派系数据并插入数据库"""
         print(f"[+] 开始处理派系数据 (语言: {lang})...")
@@ -169,9 +176,9 @@ class FactionsProcessor:
                 ja_description, ko_description, ru_description, zh_description,
                 de_short_description, en_short_description, es_short_description, fr_short_description,
                 ja_short_description, ko_short_description, ru_short_description, zh_short_description,
-                iconName
+                iconName, corporation_id, solar_system_id
             ) VALUES ({ph})
-        '''.format(ph=", ".join(["?"] * 26))
+        '''.format(ph=", ".join(["?"] * 28))
 
         for faction_id, faction_data in self.factions_data.items():
             names = wide_texts(faction_data.get('name'))
@@ -180,7 +187,8 @@ class FactionsProcessor:
             icon_name = f"faction_{faction_id}.png"
 
             factions_batch.append((
-                faction_id, *names_row(names), *names_row(descs), *names_row(shorts), icon_name
+                faction_id, *names_row(names), *names_row(descs), *names_row(shorts), icon_name,
+                faction_data.get("corporationID"), faction_data.get("solarSystemID")
             ))
             
             # 批量插入
