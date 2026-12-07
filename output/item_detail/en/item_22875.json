@@ -125,7 +125,7 @@
       "attribute_name": "canActivateInGateCloak",
       "value": 1.0,
       "categoryID": 7,
-      "display_name": "Allows activation whilst cloaked from a stargate jump",
+      "display_name": "Allows activation while cloaked from a stargate jump",
       "unit_name": "1=True 0=False"
     },
     {

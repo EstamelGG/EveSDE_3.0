@@ -160,7 +160,7 @@
       "attribute_name": "mjdShipJumpCap",
       "value": 24.0,
       "categoryID": 17,
-      "display_name": "Maximum Ship Jump cap",
+      "display_name": "Maximum Ship Jump Cap",
       "unit_name": null
     }
   ],
