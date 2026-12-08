@@ -1,0 +1,13 @@
+{
+  "type_id": 99470,
+  "name": "Tome of Little Things",
+  "description": "Each page contains one small request; however, the book's packaging has been stamped “Caution: Heavy Load”.",
+  "volume": 0.1,
+  "repackaged_volume": 0.1,
+  "capacity": null,
+  "mass": 150.0,
+  "category_name": "Special Edition Assets",
+  "group_name": "Special Edition Commodities",
+  "attributes": [],
+  "traits": []
+}

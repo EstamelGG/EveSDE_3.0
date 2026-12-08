@@ -1,0 +1,13 @@
+{
+  "type_id": 99472,
+  "name": "9-5 Receipt of Work",
+  "description": "Acknowledgment of receipt of work between 09:00 and 17:00 Universal Time. Credit on the ticket has been denied, despite confirmation of service and devotion.",
+  "volume": 1.0,
+  "repackaged_volume": 1.0,
+  "capacity": null,
+  "mass": 1.0,
+  "category_name": "Special Edition Assets",
+  "group_name": "Special Edition Commodities",
+  "attributes": [],
+  "traits": []
+}

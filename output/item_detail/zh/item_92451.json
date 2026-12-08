@@ -102,7 +102,7 @@
     },
     {
       "attribute_name": "metaLevelOld",
-      "value": 5.0,
+      "value": 15.0,
       "categoryID": 7,
       "display_name": "衍生等级",
       "unit_name": "等级"

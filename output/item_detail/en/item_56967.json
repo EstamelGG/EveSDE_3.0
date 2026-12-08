@@ -36,6 +36,13 @@
       "categoryID": 2,
       "display_name": "Shield Thermal Resistance",
       "unit_name": "%"
+    },
+    {
+      "attribute_name": "systemCryostormOverloadBonus",
+      "value": 10.0,
+      "categoryID": 0,
+      "display_name": null,
+      "unit_name": "%"
     }
   ],
   "traits": [
@@ -44,6 +51,9 @@
     },
     {
       "content": "<b>10%</b> increase in ship thermal resistances"
+    },
+    {
+      "content": "<b>10%</b> increase in Cryonic Synchronizer overload bonus"
     }
   ]
 }

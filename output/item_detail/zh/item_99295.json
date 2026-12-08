@@ -1,0 +1,25 @@
+{
+  "type_id": 99295,
+  "name": "DarkCity Interference",
+  "description": null,
+  "volume": 20.0,
+  "repackaged_volume": 20.0,
+  "capacity": null,
+  "mass": 1.0,
+  "category_name": "天体",
+  "group_name": "看不见的信标",
+  "attributes": [
+    {
+      "attribute_name": "scanProbeStrengthBonus",
+      "value": -10.0,
+      "categoryID": 7,
+      "display_name": "探针强度加成",
+      "unit_name": "%"
+    }
+  ],
+  "traits": [
+    {
+      "content": "<b>10%</b> penalty to <a href=showinfo:30013>Core</a> and <a href=showinfo:30028>Combat Scanner Probe</a> strength"
+    }
+  ]
+}

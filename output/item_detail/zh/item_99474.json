@@ -1,0 +1,13 @@
+{
+  "type_id": 99474,
+  "name": "Unclaimed Tea",
+  "description": "An unclaimed shipment from the Café des Artistes, one of the Federation’s most enterprising tea suppliers. The shipping note specifies that it is to be delivered hot.",
+  "volume": 0.1,
+  "repackaged_volume": 0.1,
+  "capacity": null,
+  "mass": 0.1,
+  "category_name": "特别版用品",
+  "group_name": "特别版商品",
+  "attributes": [],
+  "traits": []
+}

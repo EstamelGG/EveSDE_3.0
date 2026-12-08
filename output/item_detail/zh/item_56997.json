@@ -36,6 +36,13 @@
       "categoryID": 2,
       "display_name": "护盾热能抗性",
       "unit_name": "%"
+    },
+    {
+      "attribute_name": "systemCryostormOverloadBonus",
+      "value": 5.0,
+      "categoryID": 0,
+      "display_name": null,
+      "unit_name": "%"
     }
   ],
   "traits": [
@@ -44,6 +51,9 @@
     },
     {
       "content": "<b>4%</b> 舰船热能抗性提升’"
+    },
+    {
+      "content": "<b>5%</b> 低温同步器超载加成增加"
     }
   ]
 }

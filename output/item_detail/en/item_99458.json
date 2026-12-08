@@ -1,0 +1,13 @@
+{
+  "type_id": 99458,
+  "name": "CSM 21 Electee Archive Script",
+  "description": "A secure holographic datapad, used to access the CONCORD public information database.\n//archive_yulai9_ict -search\n>SEARCH INITIATED\n>SEARCH SEQUENCE… COMPLETE\n//archive_csm -search\n>ARCHIVE SEARCH… COMPLETE\n>LOADING… COMPLETE\nCouncil of Stellar Management 21 electees:\n\nZintage Enaka\nhyprviper1\nSopleb\nItaer\nPandoralica\nArhont Sibirskii\nDujek Oneye\nArrowspeed Bounty\nKshal Aideron\nMike Azariah\nLimited Liability\nSwitch 4",
+  "volume": 1.0,
+  "repackaged_volume": 1.0,
+  "capacity": null,
+  "mass": 1.0,
+  "category_name": "Special Edition Assets",
+  "group_name": "Special Edition Commodities",
+  "attributes": [],
+  "traits": []
+}

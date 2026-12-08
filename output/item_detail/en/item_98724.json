@@ -1,0 +1,91 @@
+{
+  "type_id": 98724,
+  "name": "Large Cryonic Synchronizer",
+  "description": "Developed independently by Verity Enhancements, this rig improves the overload bonus of Cryonic modules. By integrating the pathways between other Cryonic modules, it increases their performance for each module fitted up to a maximum of four modules.<br><br>Only one Cryonic Synchronizer can be fitted at a time.",
+  "volume": 5.0,
+  "repackaged_volume": 5.0,
+  "capacity": null,
+  "mass": 200.0,
+  "category_name": "Module",
+  "group_name": "Rig Synchronizer",
+  "attributes": [
+    {
+      "attribute_name": "hp",
+      "value": 40.0,
+      "categoryID": 4,
+      "display_name": "Structure Hitpoints",
+      "unit_name": "HP"
+    },
+    {
+      "attribute_name": "techLevel",
+      "value": 1.0,
+      "categoryID": 7,
+      "display_name": "Tech Level",
+      "unit_name": "Level"
+    },
+    {
+      "attribute_name": "metaLevelOld",
+      "value": 0.0,
+      "categoryID": 7,
+      "display_name": "Meta Level",
+      "unit_name": "Level"
+    },
+    {
+      "attribute_name": "upgradeCost",
+      "value": 250.0,
+      "categoryID": 1,
+      "display_name": "Calibration cost",
+      "unit_name": null
+    },
+    {
+      "attribute_name": "maxGroupFitted",
+      "value": 1.0,
+      "categoryID": 9,
+      "display_name": "Max Modules Of This Group Allowed",
+      "unit_name": null
+    },
+    {
+      "attribute_name": "rigSize",
+      "value": 3.0,
+      "categoryID": 7,
+      "display_name": "Rig Size",
+      "unit_name": "1=small 2=medium 3=l"
+    },
+    {
+      "attribute_name": "rigSetCryostormBonus",
+      "value": 0.0,
+      "categoryID": 37,
+      "display_name": "Cryonic modules fitted",
+      "unit_name": null
+    },
+    {
+      "attribute_name": "rigSetCryostormMaxModules",
+      "value": 4.0,
+      "categoryID": 37,
+      "display_name": null,
+      "unit_name": null
+    },
+    {
+      "attribute_name": "rigCryostormOverloadBonusPerModule",
+      "value": 3.75,
+      "categoryID": 0,
+      "display_name": null,
+      "unit_name": "%"
+    },
+    {
+      "attribute_name": "rigCryostormOverloadBonus",
+      "value": 7.5,
+      "categoryID": 29,
+      "display_name": "Cryonic Overload Bonus",
+      "unit_name": "%"
+    }
+  ],
+  "traits": [
+    {
+      "content": "<b>7.5%</b> bonus to overload effectiveness of Cryonic modules"
+    },
+    {
+      "content": "<b>3.75%</b> bonus to overload effectiveness per Cryonic module fitted"
+    }
+  ]
+}

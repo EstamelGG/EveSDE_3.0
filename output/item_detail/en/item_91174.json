@@ -74,7 +74,7 @@
     },
     {
       "attribute_name": "maxVelocity",
-      "value": 210.0,
+      "value": 250.0,
       "categoryID": 17,
       "display_name": "Maximum Velocity",
       "unit_name": "m/sec"
@@ -109,7 +109,7 @@
     },
     {
       "attribute_name": "maxTargetRange",
-      "value": 42500.0,
+      "value": 45000.0,
       "categoryID": 6,
       "display_name": "Maximum Targeting Range",
       "unit_name": "m"
@@ -564,7 +564,7 @@
     },
     {
       "attribute_name": "generalMiningHoldCapacity",
-      "value": 21000.0,
+      "value": 28000.0,
       "categoryID": 40,
       "display_name": "Mining Hold Capacity",
       "unit_name": "m3"
@@ -688,6 +688,12 @@
     },
     {
       "content": "<b>100%</b> bonus to <a href=showinfo:37450>Ice Harvesting</a> module critical hit chance"
+    },
+    {
+      "content": "<b>20%</b> bonus to warp speed within a Volatile Ice Storm"
+    },
+    {
+      "content": "<b>10%</b> bonus to overloading within a Volatile Ice Storm"
     },
     {
       "content": "<b>20%</b> bonus to <a href=showinfo:37450>Ice Harvesting</a> module range"

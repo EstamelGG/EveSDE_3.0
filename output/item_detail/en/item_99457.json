@@ -1,0 +1,13 @@
+{
+  "type_id": 99457,
+  "name": "Cheevos Snack Bag",
+  "description": "<i>Each bag of Cheevos™ cheese puffs comes with a sense of temporary accomplishment, followed by a burning need to consume every bag of Cheevos ever produced.</i>",
+  "volume": 0.1,
+  "repackaged_volume": 0.1,
+  "capacity": null,
+  "mass": 0.1,
+  "category_name": "Special Edition Assets",
+  "group_name": "Special Edition Commodities",
+  "attributes": [],
+  "traits": []
+}

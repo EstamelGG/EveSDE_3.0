@@ -1,0 +1,13 @@
+{
+  "type_id": 98839,
+  "name": "Cryonic Component",
+  "description": "A piece of technology adapted for the harsh environment of volatile ice storms.\n\nTrade to the Nexus FreeNet for rewards, hidden inside the Loyalty Point Store in DED and empire Navy stations.",
+  "volume": 0.001,
+  "repackaged_volume": 0.001,
+  "capacity": null,
+  "mass": 0.001,
+  "category_name": "特别版用品",
+  "group_name": "特别版商品",
+  "attributes": [],
+  "traits": []
+}

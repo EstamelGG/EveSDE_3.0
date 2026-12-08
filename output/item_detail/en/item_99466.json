@@ -1,0 +1,13 @@
+{
+  "type_id": 99466,
+  "name": "Strontium Resupply Container",
+  "description": "A massive container, now empty, that once carried a resupply shipment of Strontium Clathrates intended for the No Vacancies alliance. The container’s shipping manifest indicates this was the 99th out of 100 such shipments.",
+  "volume": 1.0,
+  "repackaged_volume": 1.0,
+  "capacity": null,
+  "mass": 1.0,
+  "category_name": "Special Edition Assets",
+  "group_name": "Special Edition Commodities",
+  "attributes": [],
+  "traits": []
+}

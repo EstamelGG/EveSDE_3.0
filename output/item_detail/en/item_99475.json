@@ -1,0 +1,13 @@
+{
+  "type_id": 99475,
+  "name": "Melted Cargo Container",
+  "description": "This cargo container survived countless jumps before encountering a leaking bottle of cosmetic solvent. Its contents are now considerably easier for its owner to access.",
+  "volume": 1.0,
+  "repackaged_volume": 1.0,
+  "capacity": null,
+  "mass": 1.0,
+  "category_name": "Special Edition Assets",
+  "group_name": "Special Edition Commodities",
+  "attributes": [],
+  "traits": []
+}

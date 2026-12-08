@@ -74,7 +74,7 @@
     },
     {
       "attribute_name": "maxVelocity",
-      "value": 210.0,
+      "value": 250.0,
       "categoryID": 17,
       "display_name": "最大速度",
       "unit_name": "m/s"
@@ -109,7 +109,7 @@
     },
     {
       "attribute_name": "maxTargetRange",
-      "value": 42500.0,
+      "value": 45000.0,
       "categoryID": 6,
       "display_name": "锁定范围上限",
       "unit_name": "m"
@@ -564,7 +564,7 @@
     },
     {
       "attribute_name": "generalMiningHoldCapacity",
-      "value": 21000.0,
+      "value": 28000.0,
       "categoryID": 40,
       "display_name": "矿舱容量",
       "unit_name": "m3"
@@ -688,6 +688,12 @@
     },
     {
       "content": "<b>100%</b> <a href=showinfo:37450>冰矿采集</a>装备暴击几率加成"
+    },
+    {
+      "content": "<b>20%</b> 在不稳定冰风暴中的曲速加成"
+    },
+    {
+      "content": "<b>10%</b> 不稳定冰风暴中的超载加成"
     },
     {
       "content": "<b>20%</b> <a href=showinfo:37450>冰矿采集</a>装备范围加成"

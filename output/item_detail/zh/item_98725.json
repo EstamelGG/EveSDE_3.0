@@ -1,0 +1,101 @@
+{
+  "type_id": 98725,
+  "name": "卡塔的改良版中型低温同步器",
+  "description": "该改装件基于真理增强集团的原始设计，由被称为“尤尔·卡塔”的匿名举报者改装。该改装件可提高低温装备的超载加成。通过整合其他低温装备之间的连接路径，提高每个已装配装备的性能，最多可提升四个装备的性能。<br><br>卡塔的改装进一步拓展了真理增强集团在超维风暴领域的研究成果。该改装件可减少低温装备过载造成的超载伤害，同时进一步提高其过载性能。<br><br>每次只能装配一个低温同步器。",
+  "volume": 5.0,
+  "repackaged_volume": 5.0,
+  "capacity": null,
+  "mass": 200.0,
+  "category_name": "装备",
+  "group_name": "改装件同步器",
+  "attributes": [
+    {
+      "attribute_name": "hp",
+      "value": 40.0,
+      "categoryID": 4,
+      "display_name": "结构值",
+      "unit_name": "HP"
+    },
+    {
+      "attribute_name": "techLevel",
+      "value": 1.0,
+      "categoryID": 7,
+      "display_name": "科技等级",
+      "unit_name": "等级"
+    },
+    {
+      "attribute_name": "metaLevelOld",
+      "value": 0.0,
+      "categoryID": 7,
+      "display_name": "衍生等级",
+      "unit_name": "等级"
+    },
+    {
+      "attribute_name": "upgradeCost",
+      "value": 250.0,
+      "categoryID": 1,
+      "display_name": "校准值消耗",
+      "unit_name": null
+    },
+    {
+      "attribute_name": "maxGroupFitted",
+      "value": 1.0,
+      "categoryID": 9,
+      "display_name": "该武器组所允许的最大装备数量",
+      "unit_name": null
+    },
+    {
+      "attribute_name": "rigSize",
+      "value": 2.0,
+      "categoryID": 7,
+      "display_name": "改装件尺寸",
+      "unit_name": "1=小型  2=中型  3=大型"
+    },
+    {
+      "attribute_name": "rigSetCryostormBonus",
+      "value": 0.0,
+      "categoryID": 37,
+      "display_name": "已装配低温装备",
+      "unit_name": null
+    },
+    {
+      "attribute_name": "rigSetCryostormMaxModules",
+      "value": 4.0,
+      "categoryID": 37,
+      "display_name": null,
+      "unit_name": null
+    },
+    {
+      "attribute_name": "rigCryostormOverloadBonusPerModule",
+      "value": 5.0,
+      "categoryID": 0,
+      "display_name": null,
+      "unit_name": "%"
+    },
+    {
+      "attribute_name": "rigCryostormOverloadBonus",
+      "value": 12.5,
+      "categoryID": 29,
+      "display_name": "低温超载加成",
+      "unit_name": "%"
+    },
+    {
+      "attribute_name": "rigCryostormHeatDamageBonus",
+      "value": -20.0,
+      "categoryID": 29,
+      "display_name": "低温超载伤害加成",
+      "unit_name": "%"
+    }
+  ],
+  "traits": [
+    {
+      "content": "<b>12.5%</b> 低温装备超载效果加成"
+    },
+    {
+      "content": "<b>5%</b> 每装配一个低温装备提供的超载效果加成"
+    },
+    {
+      "content": "<b>20%</b> 低温装备的超载伤害减免"
+    }
+  ]
+}
