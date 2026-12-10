@@ -1,7 +1,7 @@
 {
   "type_id": 97904,
-  "name": "Penitence",
-  "description": "Empress Catiz Tash-Murkon watched closely as the Caldari awarded vessels surrounded by controversy and accusations of pirate-connections for Alliance Tournament XXI. Wanting to send a clear message of Amarrian faith, solidarity, and strength, she therefore commissioned two powerful and significant designs from Khanid Innovations, in a symbolic gesture toward the kingdom she helped bring closer to the Empire through her trade agreements.\n\nIn an official statement introducing the Penintence, the Empress states: “The enemies of Amarr need to be reminded that the empire was destined by God to rule over the universe in His name. The Penitence is a symbolic spearhead ready to pierce the heart of blasphemers and harbingers of sin. By placing the most formidable pilots in New Eden in these exclusive hulls, we send a clear message.\n\nOnly the penitent will be spared, should they encounter the holy wrath of the Amarr empire.”",
+  "name": "赎罪级",
+  "description": "女皇卡蒂斯·塔什蒙贡密切关注着第二十一届联盟锦标赛，加达里在该届赛事中颁发的奖励舰船饱受争议，还被指与海盗存在关联。为了传达艾玛人坚定的信仰、团结与力量，她委托卡尼迪创新集团打造了两款强大而意义非凡的舰船设计，以此象征性地致意卡尼迪王国——正是她通过贸易协定拉近了该王国与帝国的关系。\n\n在介绍赎罪级的官方声明中，女皇表示：“必须让艾玛的敌人记住，帝国受神的旨意，以神之名统治宇宙。赎罪级是一柄象征性的利矛，随时准备刺穿亵渎者与罪恶先驱的心脏。让新伊甸最强大的飞行员驾驶这些独一无二的舰船，我们就传达了一个明确的信息。\n\n唯有悔罪之人，才能在遭遇艾玛帝国的神圣怒火时得到宽恕。”",
   "volume": 118000.0,
   "repackaged_volume": 10000.0,
   "capacity": 475.0,
@@ -670,40 +670,40 @@
   ],
   "traits": [
     {
-      "content": "Cannot be detected by directional scanners"
+      "content": "不能被定向扫描器探测到"
     },
     {
-      "content": "Can fit <a href=showinfo:28654>Warp Disruption Field Generator</a> and <a href=showinfo:21096>Cynosural Field Generator</a> modules"
+      "content": "可以装配<a href=showinfo:28654>跃迁扰断力场发生器</a>和<a href=showinfo:21096>诱导力场发生器</a>装备"
     },
     {
-      "content": "<b>20%</b> bonus to all armor resistances"
+      "content": "<b>20%</b> 装甲抗性加成"
     },
     {
-      "content": "<b>12.5%</b> bonus to <a href=showinfo:3436>Drone</a> microwarp velocity"
+      "content": "<b>12.5%</b> <a href=showinfo:3436>无人机</a>最大速度加成"
     },
     {
-      "content": "<b>50%</b> reduction to signature radius penalty from <a href=showinfo:28654>Warp Disruption Field Generator</a>"
+      "content": "<b>50%</b> <a href=showinfo:28654>跃迁扰断力场发生器</a>的信号半径惩罚降低"
     },
     {
-      "content": "<b>10%</b> bonus to <a href=showinfo:3434>Weapon Disruptor</a> effectiveness"
+      "content": "<b>10%</b> <a href=showinfo:3434>武器扰断器</a>效果加成"
     },
     {
-      "content": "<b>25%</b> bonus to <a href=showinfo:3436>Drone</a> hitpoints and damage"
+      "content": "<b>25%</b> <a href=showinfo:3436>无人机</a>伤害和HP加成"
     },
     {
-      "content": "<b>7500</b> bonus to <a href=showinfo:3436>Drone</a> operation range"
+      "content": "<b>7500</b> <a href=showinfo:3436>无人机</a>操纵距离加成"
     },
     {
-      "content": "<b>50%</b> bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> optimal range"
+      "content": "<b>50%</b> <a href=showinfo:3423>掠能器</a>和<a href=showinfo:3423>能量中和器</a>最佳射程加成"
     },
     {
-      "content": "<b>30%</b> bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> falloff range"
+      "content": "<b>30%</b> <a href=showinfo:3423>掠能器</a>和<a href=showinfo:3423>能量中和器</a>失准范围加成"
     },
     {
-      "content": "<b>40%</b> bonus to <a href=showinfo:3423>Energy Nosferatu</a> and <a href=showinfo:3423>Energy Neutralizer</a> drain amount"
+      "content": "<b>40%</b> <a href=showinfo:3423>掠能器</a>和<a href=showinfo:3423>能量中和器</a>吸取量加成"
     },
     {
-      "content": "<b>10%</b> bonus to <a href=showinfo:28654>Warp Disruption Field Generator</a> range"
+      "content": "<b>10%</b> <a href=showinfo:28654>跃迁扰断力场发生器</a>扰断范围加成"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "type_id": 97793,
-  "name": "Herald",
+  "name": "传令官级",
   "description": "一千多年以来，对萨萨比克教派而言，分辨和尊崇学者已然成为社会生活的一部分。但近年来，这种习俗反而退居次位，因为血袭者开始痴迷于获取、检测以及操纵血液，并将此奉为他们的核心事务。对学者的崇敬，而今只剩下些许余音。例如，教徒仍对奥玛·萨利库萨近乎顶礼膜拜；又如，在萨萨比克教派里仍有那种心照不宣又普遍认同的信念，即他们每一个人都是新伊甸的学者，都在某种程度上是那些血液仪式的受益者。",
   "volume": 28100.0,
   "repackaged_volume": 2500.0,
@@ -663,31 +663,31 @@
   ],
   "traits": [
     {
-      "content": "<b>50%</b> increase in capacitor warfare resistance"
+      "content": "<b>50%</b> 电容战抗性加成"
     },
     {
-      "content": "<b>50%</b> reduction in <a href=showinfo:3454>Microwarpdrive</a> signature radius penalty"
+      "content": "<b>50%</b> <a href=showinfo:3454>微型跃迁推进器</a>的信号半径惩罚降低"
     },
     {
-      "content": "Can fit <a href=showinfo:47254>Assault Damage Controls</a>"
+      "content": "可以装配<a href=showinfo:47254>突击损伤控制</a>装备"
     },
     {
-      "content": "<b>12.5%</b> bonus to <a href=showinfo:3434>Weapon Disruptor</a> effectiveness"
+      "content": "<b>12.5%</b> <a href=showinfo:3434>武器扰断器</a>效果加成"
     },
     {
-      "content": "<b>5%</b> bonus to <a href=showinfo:3303>Small Energy Turret</a> rate of fire"
+      "content": "<b>5%</b> <a href=showinfo:3303>小型能量炮台</a>射速加成"
     },
     {
-      "content": "<b>20%</b> bonus to <a href=showinfo:3303>Small Energy Turret</a> optimal range"
+      "content": "<b>20%</b> <a href=showinfo:3303>小型能量炮台</a>最佳射程加成"
     },
     {
-      "content": "<b>40%</b> bonus to <a href=showinfo:3303>Small Energy Turret</a> damage"
+      "content": "<b>40%</b> <a href=showinfo:3303>小型能量炮台</a>伤害加成"
     },
     {
-      "content": "<b>4%</b> bonus to all armor resistances"
+      "content": "<b>4%</b> 装甲抗性加成"
     },
     {
-      "content": "<b>5%</b> reduction in ship capacitor recharge time"
+      "content": "<b>5%</b> 电容回充速度加成"
     }
   ]
 }
