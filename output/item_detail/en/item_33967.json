@@ -1,7 +1,7 @@
 {
   "type_id": 33967,
   "name": "Low-grade Talisman Delta",
-  "description": "This cybernetic subprocessor has been modified by Blood Raider scientists for use by their elite officers. \n\nPrimary Effect: +2 bonus to Intelligence\n\nSecondary Effect: 4% reduction in the duration of modules requiring the Capacitor Emission Systems skill\n\nSet Effect: 2.5% bonus to the strength of all Talisman implant secondary effects",
+  "description": "This cybernetic subprocessor has been modified by Blood Raider scientists for use by their elite officers. \n\n<b>Primary Effect:</b> +2 bonus to Intelligence\n<b>Secondary Effect:</b> 4% reduction in the duration of modules requiring the Capacitor Emission Systems skill\n<b>Set Effect:</b> 2.5% bonus to the strength of all Talisman implant secondary effects",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

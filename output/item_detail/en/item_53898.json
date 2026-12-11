@@ -1,7 +1,7 @@
 {
   "type_id": 53898,
   "name": "Mid-grade Savior Gamma",
-  "description": "This neural boost has been modified by Angel scientists for use by their elite officers.\n\nPrimary Effect: +3 Bonus to Willpower\n\nSecondary Effect: 2% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 10% bonus to the strength of all Savior implant secondary effects",
+  "description": "This neural boost has been modified by Angel scientists for use by their elite officers.\n\n<b>Primary Effect:</b> +3 Bonus to Willpower\n<b>Secondary Effect:</b> 2% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n<b>Set Effect:</b> 10% bonus to the strength of all Savior implant secondary effects",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

@@ -1,7 +1,7 @@
 {
   "type_id": 42201,
   "name": "Low-grade Asklepian Epsilon",
-  "description": "This social adaptation chip has been modified by Serpentis scientists for use by their elite officers.\n\nPrimary Effect: +2 bonus to Charisma\n\nSecondary Effect: 5% bonus to armor repair amount\n\nSet Effect: 2.5% bonus to the strength of all Asklepian implant secondary effects\n\nNote: Has no effect on capital sized modules.",
+  "description": "This social adaptation chip has been modified by Serpentis scientists for use by their elite officers.\n\n<b>Primary Effect:</b> +2 bonus to Charisma\n<b>Secondary Effect:</b> 5% bonus to armor repair amount\n<b>Set Effect:</b> 2.5% bonus to the strength of all Asklepian implant secondary effects\n\nNote: Has no effect on capital sized modules.",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

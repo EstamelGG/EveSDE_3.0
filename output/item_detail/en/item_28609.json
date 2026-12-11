@@ -1,7 +1,7 @@
 {
   "type_id": 28609,
   "name": "Heavy Interdiction Cruisers",
-  "description": "Skill for operation of Heavy Interdiction Cruisers.",
+  "description": "Skill for the operation of Heavy Interdiction Cruisers.",
   "volume": 0.01,
   "repackaged_volume": 0.01,
   "capacity": null,

@@ -1,7 +1,7 @@
 {
   "type_id": 33918,
   "name": "Low-grade Centurion Beta",
-  "description": "This memory augmentation has been modified by Mordus scientists for use by their elite officers.\n\nPrimary Effect: +2 bonus to Memory \n\nSecondary Effect: 2% bonus to optimal range of ECM, Remote Sensor Dampers, Weapon Disruptors and Target Painters\n\nSet Effect: 2.5% bonus to the strength of all Centurion implant secondary effects",
+  "description": "This memory augmentation has been modified by Mordus scientists for use by their elite officers.\n\n<b>Primary Effect:</b> +2 bonus to Memory \n<b>Secondary Effect:</b> 2% bonus to optimal range of ECM, Remote Sensor Dampers, Weapon Disruptors and Target Painters\n<b>Set Effect:</b> 2.5% bonus to the strength of all Centurion implant secondary effects",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

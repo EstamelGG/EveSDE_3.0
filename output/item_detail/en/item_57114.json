@@ -1,7 +1,7 @@
 {
   "type_id": 57114,
   "name": "Low-grade Rapture Epsilon",
-  "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +2 bonus to Charisma\n\nSecondary Effect: 5% reduction to capacitor recharge time\n\nSet Effect: 2.5% bonus to the strength of all Rapture implant secondary effects",
+  "description": "This social adaptation chip appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of the Nation and related factions. It provides increasing capacitor recharge rate bonuses when plugged in alongside other implants from the same set.\n\n<b>Primary Effect:</b> +2 bonus to Charisma\n<b>Secondary Effect:</b> 5% reduction to capacitor recharge time\n<b>Set Effect:</b> 2.5% bonus to the strength of all Rapture implant secondary effects",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

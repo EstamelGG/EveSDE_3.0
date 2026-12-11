@@ -1,7 +1,7 @@
 {
   "type_id": 29029,
   "name": "Jump Freighters",
-  "description": "Skill for operation of Jump Freighters.",
+  "description": "Skill for the operation of Jump Freighters.",
   "volume": 0.01,
   "repackaged_volume": 0.01,
   "capacity": null,

@@ -1,7 +1,7 @@
 {
   "type_id": 33932,
   "name": "Low-grade Edge Epsilon",
-  "description": "This social adaptation chip has been modified by Syndicate scientists for use by their elite officers.\n\nPrimary Effect: +2 bonus to Charisma\n\nSecondary Effect: 5% reduction to booster side effects\n\nSet Effect: 2.5% bonus to the strength of all Edge implant secondary effects",
+  "description": "This social adaptation chip has been modified by Syndicate scientists for use by their elite officers.\n\n<b>Primary Effect:</b> +2 bonus to Charisma\n<b>Secondary Effect:</b> 5% reduction to booster side effects\n<b>Set Effect:</b> 2.5% bonus to the strength of all Edge implant secondary effects",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

@@ -1,7 +1,7 @@
 {
   "type_id": 31958,
   "name": "High-grade Grail Gamma",
-  "description": "This neural boost has been modified by Amarr scientists for use by their elite officers.\n\nPrimary Effect: +4 Bonus to Willpower\n\nSecondary Effect: 3% bonus to ship's radar sensor strength\n\nSet Effect: 15% bonus to the strength of all high-grade Grail implant secondary effects. Set effect not cumulative with low-grade Grail implants",
+  "description": "This neural boost has been modified by Amarr scientists for use by their elite officers.\n\n<b>Primary Effect:</b> +4 Bonus to Willpower\n<b>Secondary Effect:</b> 3% bonus to ship's radar sensor strength\n<b>Set Effect:</b> 15% bonus to the strength of all high-grade Grail implant secondary effects. Set effect not cumulative with low-grade Grail implants",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

@@ -1,7 +1,7 @@
 {
   "type_id": 19555,
   "name": "High-grade Snake Epsilon",
-  "description": "This social adaptation chip has been modified by Serpentis scientists for use by their elite smugglers. \n\nPrimary Effect: +4 bonus to Charisma\n\nSecondary Effect: 1% bonus to maximum velocity\n\nSet Effect: 15% bonus to the strength of all Snake implant secondary effects",
+  "description": "This social adaptation chip has been modified by Serpentis scientists for use by their elite smugglers. \n\n<b>Primary Effect:</b> +4 bonus to Charisma\n<b>Secondary Effect:</b> 1% bonus to maximum velocity\n<b>Set Effect:</b> 15% bonus to the strength of all Snake implant secondary effects",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

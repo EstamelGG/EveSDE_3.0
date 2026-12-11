@@ -1,7 +1,7 @@
 {
   "type_id": 53711,
   "name": "High-grade Nirvana Beta",
-  "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\nPrimary Effect: +4 bonus to Memory\n\nSecondary Effect: 2% bonus to shield hitpoints\n\nSet Effect: 15% bonus to the strength of all Nirvana implant secondary effects",
+  "description": "This memory augmentation appears to have been developed using Sansha's Nation technology and is likely to be used by elite pilots of Nation and related factions. It provides increasing shield hitpoint bonuses when plugged in alongside other implants from the same set.\n\n<b>Primary Effect:</b> +4 bonus to Memory\n<b>Secondary Effect:</b> 2% bonus to shield hitpoints\n<b>Set Effect:</b> 15% bonus to the strength of all Nirvana implant secondary effects",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

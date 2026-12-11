@@ -1,7 +1,7 @@
 {
   "type_id": 33950,
   "name": "Low-grade Nomad Epsilon",
-  "description": "This social adaptation chip has been modified by Thukker scientists for use by their elite officers.\n\nPrimary Effect: +2 bonus to Charisma\n\nSecondary Effect: 5% bonus to agility\n\nSet Effect: 2.5% bonus to the strength of all Nomad implant secondary effects",
+  "description": "This social adaptation chip has been modified by Thukker scientists for use by their elite officers.\n\n<b>Primary Effect:</b> +2 bonus to Charisma\n<b>Secondary Effect:</b> 5% bonus to agility\n<b>Set Effect:</b> 2.5% bonus to the strength of all Nomad implant secondary effects",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

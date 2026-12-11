@@ -1,7 +1,7 @@
 {
   "type_id": 22109,
   "name": "Mid-grade Crystal Delta",
-  "description": "This cybernetic subprocessor has been modified by Guristas scientists for use by their elite officers. \n\nPrimary Effect: +3 bonus to Intelligence \n\nSecondary Effect: 4% bonus to shield boost amount\n\nSet Effect: 10% bonus to the strength of all Crystal implant secondary effects\n\nNote: Has no effect on capital sized modules.",
+  "description": "This cybernetic subprocessor has been modified by Guristas scientists for use by their elite officers. \n\n<b>Primary Effect:</b> +3 bonus to Intelligence \n<b>Secondary Effect:</b> 4% bonus to shield boost amount\n<b>Set Effect:</b> 10% bonus to the strength of all Crystal implant secondary effects\n\nNote: Has no effect on capital sized modules.",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

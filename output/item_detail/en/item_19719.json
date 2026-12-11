@@ -1,7 +1,7 @@
 {
   "type_id": 19719,
   "name": "Transport Ships",
-  "description": "Skill for operation of Transport Ships.",
+  "description": "Skill for the operation of Transport Ships.",
   "volume": 0.01,
   "repackaged_volume": 0.01,
   "capacity": null,

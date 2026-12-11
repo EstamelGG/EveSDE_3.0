@@ -1,7 +1,7 @@
 {
   "type_id": 12092,
   "name": "Interceptors",
-  "description": "Skill for operation of Interceptors.",
+  "description": "Skill for the operation of Interceptors.",
   "volume": 0.01,
   "repackaged_volume": 0.01,
   "capacity": null,

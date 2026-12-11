@@ -1,7 +1,7 @@
 {
   "type_id": 12096,
   "name": "Logistics Cruisers",
-  "description": "Skill for operation of Logistics cruisers.",
+  "description": "Skill for the operation of Logistics Cruisers.",
   "volume": 0.01,
   "repackaged_volume": 0.01,
   "capacity": null,

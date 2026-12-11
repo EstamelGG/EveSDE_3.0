@@ -1,7 +1,7 @@
 {
   "type_id": 20158,
   "name": "High-grade Crystal Gamma",
-  "description": "This neural boost has been modified by Guristas scientists for use by their elite officers.\n\nPrimary Effect: +4 bonus to Willpower\n\nSecondary Effect: 3% bonus to shield boost amount\n\nSet Effect: 15% bonus to the strength of all Crystal implant secondary effects\n\nNote: Has no effect on capital sized modules.",
+  "description": "This neural boost has been modified by Guristas scientists for use by their elite officers.\n\n<b>Primary Effect:</b> +4 bonus to Willpower\n<b>Secondary Effect:</b> 3% bonus to shield boost amount\n<b>Set Effect:</b> 15% bonus to the strength of all Crystal implant secondary effects\n\nNote: Has no effect on capital sized modules.",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

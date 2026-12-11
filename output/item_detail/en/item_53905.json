@@ -1,7 +1,7 @@
 {
   "type_id": 53905,
   "name": "Low-grade Savior Delta",
-  "description": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \n\nPrimary Effect: +2 Bonus to Intelligence\n\nSecondary Effect: 2.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n\nSet Effect: 2.5% bonus to the strength of all Savior implant secondary effects",
+  "description": "This cybernetic subprocessor has been modified by Angel scientists for use by their elite officers. \n\n<b>Primary Effect:</b> +2 Bonus to Intelligence\n<b>Secondary Effect:</b> 2.5% reduction in the cycle time and capacitor activation cost of subcapital remote armor repairers and remote shield boosters\n<b>Set Effect:</b> 2.5% bonus to the strength of all Savior implant secondary effects",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,
