@@ -1,13 +1,13 @@
 {
   "type_id": 96128,
-  "name": "中型联邦海军同步器",
+  "name": "中型联邦海军协同器",
   "description": "该改装件由联邦海军开发，可提升混合炮台性能、装甲维修量和结构值。它还能连通联邦海军技术体系，将各项装备的效果串联起来。装配的联邦海军装备越多，性能提升就越显著。惩罚：在一艘舰船上使用多个这类装备或多个与该装备作用一致的类似装备将削弱实际使用效果。可通过训练<a href=showinfo:96100>同步改装技术</a>技能来降低装配该改装件所带来的CPU影响。",
   "volume": 5.0,
   "repackaged_volume": 5.0,
   "capacity": null,
   "mass": 200.0,
   "category_name": "装备",
-  "group_name": "改装件同步器",
+  "group_name": "改装件协同器",
   "attributes": [
     {
       "attribute_name": "hp",

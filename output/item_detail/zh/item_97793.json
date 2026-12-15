@@ -663,13 +663,13 @@
   ],
   "traits": [
     {
-      "content": "<b>50%</b> 电容战抗性加成"
+      "content": "<b>50%</b> 电容战抗性增强"
     },
     {
-      "content": "<b>50%</b> <a href=showinfo:3454>微型跃迁推进器</a>的信号半径惩罚降低"
+      "content": "<b>50%</b> <a href=showinfo:3454>微型跃迁推进器</a>的信号半径惩罚减少"
     },
     {
-      "content": "可以装配<a href=showinfo:47254>突击损伤控制</a>装备"
+      "content": "可以装配<a href=showinfo:47254>突击型损伤控制</a>装备"
     },
     {
       "content": "<b>12.5%</b> <a href=showinfo:3434>武器扰断器</a>效果加成"
