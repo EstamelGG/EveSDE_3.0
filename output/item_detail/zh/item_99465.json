@@ -1,7 +1,7 @@
 {
   "type_id": 99465,
-  "name": "Span's Spring Trap",
-  "description": "A pressurized spring recovered from one of 250 mobile warp disruptors found around the region of Pochven. Left behind by an industrious capsuleer, these caused severe disruptions to the regular flow of traffic at planets, suns, and stargates, leading to the glorification or mortification of commuters.",
+  "name": "斯潘的弹簧陷阱",
+  "description": "一个从波赫文地区周围发现的250个移动式跃迁扰断器中回收的加压弹簧。这些物品是一位勤勉的克隆飞行员遗留下来的，曾严重扰乱行星、恒星和星门附近的正常交通秩序，让往来通勤者或声名大噪，或颜面扫地。",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

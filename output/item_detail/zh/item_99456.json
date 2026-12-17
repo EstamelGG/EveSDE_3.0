@@ -1,7 +1,7 @@
 {
   "type_id": 99456,
-  "name": "Rorqual Supply Key",
-  "description": "A key to a secret supply room aboard a Rorqual containing a prototype hybrid control interface for New Eden’s least conventional capital pilot.\n\n<i>“With the right mootivation, anything is possible.”</i>",
+  "name": "长须鲸级补给舱钥匙",
+  "description": "一把通往长须鲸级舰船秘密补给舱的钥匙。舱内存放着一套原型混合控制界面，专为新伊甸最不走寻常路的旗舰飞行员打造。<i>“只要动机是对的，一切皆有可能。”</i>",
   "volume": 0.01,
   "repackaged_volume": 0.01,
   "capacity": null,

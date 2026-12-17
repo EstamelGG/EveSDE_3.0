@@ -1,7 +1,7 @@
 {
   "type_id": 99457,
-  "name": "Cheevos Snack Bag",
-  "description": "<i>Each bag of Cheevos™ cheese puffs comes with a sense of temporary accomplishment, followed by a burning need to consume every bag of Cheevos ever produced.</i>",
+  "name": "Cheevos零食包",
+  "description": "<i>每袋Cheevos™芝士泡芙都能带来一阵短暂的成就感，紧接着便会让人产生一种难以抑制的冲动，恨不得把有史以来生产的每一袋Cheevos都吃个精光。</i>",
   "volume": 0.1,
   "repackaged_volume": 0.1,
   "capacity": null,

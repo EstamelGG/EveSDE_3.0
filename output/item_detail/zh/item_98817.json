@@ -1,7 +1,7 @@
 {
   "type_id": 98817,
   "name": "萨沙爱国者反应式护盾增强器",
-  "description": "The Reactive Shield Hardener features responsive projection technology that reacts to shield damage by shifting between resistances over time. This makes it able to align its defenses against whichever incoming damage types are prevalent.\n\nThe module spreads 60% resistance over the four damage types, starting at 15% in each.\n\nOnly one of this module type can be fitted at a time.",
+  "description": "反应式护盾增强器采用响应式投射技术，可根据护盾受到的损伤，随时间推移动态调整各项抗性。这种特性使它无论在应对何种类型的伤害时都能表现得游刃有余。这个装备提供的四种伤害类型抗性的总和为60%，每种最低为15%。每次只能装配一个这种类型的装备。",
   "volume": 25.0,
   "repackaged_volume": 25.0,
   "capacity": null,

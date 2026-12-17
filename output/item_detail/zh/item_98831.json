@@ -1,6 +1,6 @@
 {
   "type_id": 98831,
-  "name": "Kattar’s Modified Tracking Disruptor",
+  "name": "卡塔改良版索敌扰断器",
   "description": "干扰对方舰船的炮台射程和追踪速度。该装备可与脚本合用来提升其在某些方面的效果。惩罚：在一艘舰船上使用多个这类装备或多个与该装备作用一致的类似装备将削弱实际使用效果。",
   "volume": 5.0,
   "repackaged_volume": 5.0,

@@ -1,7 +1,7 @@
 {
   "type_id": 99466,
-  "name": "Strontium Resupply Container",
-  "description": "A massive container, now empty, that once carried a resupply shipment of Strontium Clathrates intended for the No Vacancies alliance. The container’s shipping manifest indicates this was the 99th out of 100 such shipments.",
+  "name": "锶补给货柜",
+  "description": "一个巨大的货柜，如今已空空如也。它曾装载着一批运往“无空缺”联盟的锶包合物补给。货柜的货运清单显示，这是100批货物中的第99批。",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

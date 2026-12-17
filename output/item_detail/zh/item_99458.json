@@ -1,7 +1,7 @@
 {
   "type_id": 99458,
-  "name": "CSM 21 Electee Archive Script",
-  "description": "A secure holographic datapad, used to access the CONCORD public information database.\n//archive_yulai9_ict -search\n>SEARCH INITIATED\n>SEARCH SEQUENCE… COMPLETE\n//archive_csm -search\n>ARCHIVE SEARCH… COMPLETE\n>LOADING… COMPLETE\nCouncil of Stellar Management 21 electees:\n\nZintage Enaka\nhyprviper1\nSopleb\nItaer\nPandoralica\nArhont Sibirskii\nDujek Oneye\nArrowspeed Bounty\nKshal Aideron\nMike Azariah\nLimited Liability\nSwitch 4",
+  "name": "第二十一届CSM当选人档案脚本",
+  "description": "确保信息安全的全息数据盘，用于访问统合部的公共信息数据库。//archive_yulai9_ict -search >搜索启动 >搜索序列……//archive_csm -search >档案搜索……完成 >加载中……完成 星际管理理事会第21届当选者：Zintage Enaka hyprviper1 Sopleb Itaer Pandoralica Arhont Sibirskii Dujek Oneye Arrowspeed Bounty Kshal Aideron Mike Azariah Limited Liability Switch 4",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

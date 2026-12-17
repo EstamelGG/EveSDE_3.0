@@ -1,7 +1,7 @@
 {
   "type_id": 99463,
-  "name": "Crime Report Number 3V3R00K135",
-  "description": "A copy of a criminal report detailing the theft of assets in excess of 100b ISK from a capsuleer training program, which caused major disruptions to its educational curriculum. \n\nThe reporter, who is described in the document as a well-known “Cookie Service Manager”, withdrew their complaint after charitable outreach from across the cluster covered all losses. The closing statement reads, “Someone emptied our hangars. Unfortunately for them, they forgot to steal the community.”",
+  "name": "犯罪报告编号：3V3R00K135",
+  "description": "一份犯罪报告的副本，详细记录了一起从克隆飞行员培训项目中盗窃价值超过1000亿星币资产的事件，该事件对其教育课程造成了重大干扰。在全星系范围内的慈善募捐弥补了所有损失后，报告人（文件中将其描述为知名的“饼干服务经理”）撤回了投诉。结语写道：“有人清空了我们的机库。”可惜的是，他们忘了偷走整个社区。",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

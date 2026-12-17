@@ -1,7 +1,7 @@
 {
   "type_id": 99470,
-  "name": "Tome of Little Things",
-  "description": "Each page contains one small request; however, the book's packaging has been stamped “Caution: Heavy Load”.",
+  "name": "琐事录",
+  "description": "每一页都只包含一个小小的请求；然而，书籍包装上却盖着“注意：重型负载”的印章。",
   "volume": 0.1,
   "repackaged_volume": 0.1,
   "capacity": null,

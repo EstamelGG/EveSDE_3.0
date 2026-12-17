@@ -1,7 +1,7 @@
 {
   "type_id": 99475,
-  "name": "Melted Cargo Container",
-  "description": "This cargo container survived countless jumps before encountering a leaking bottle of cosmetic solvent. Its contents are now considerably easier for its owner to access.",
+  "name": "融化的货柜集装箱",
+  "description": "在遭遇一瓶泄漏的化妆品溶剂之前，这个货柜集装箱经历了无数次的跃迁。对货柜持有人来说，它的内容物现在显然更容易获取了。",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

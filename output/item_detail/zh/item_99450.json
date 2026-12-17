@@ -1,7 +1,7 @@
 {
   "type_id": 99450,
-  "name": "Burnt-out Wheel Generator",
-  "description": "Designed for a small, round-cheeked mammal with an enthusiastic work ethic, this generator wheel was recovered after Atioth’s record-breaking event. The wheel is warped, its bearings are fused, and its former operator was not available for comment.",
+  "name": "烧毁的轮式发生器",
+  "description": "这款发电机轮专为一种体型娇小、脸颊圆润且充满工作激情的哺乳动物设计，是在艾蒂斯破纪录的活动结束后回收的。它的轮轴已经变形，轴承也已熔结，其前任操作员目前无法接受采访。",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,

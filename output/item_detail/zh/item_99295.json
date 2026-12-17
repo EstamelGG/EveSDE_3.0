@@ -1,6 +1,6 @@
 {
   "type_id": 99295,
-  "name": "DarkCity Interference",
+  "name": "黑暗之城干扰",
   "description": null,
   "volume": 20.0,
   "repackaged_volume": 20.0,
@@ -19,7 +19,7 @@
   ],
   "traits": [
     {
-      "content": "<b>10%</b> penalty to <a href=showinfo:30013>Core</a> and <a href=showinfo:30028>Combat Scanner Probe</a> strength"
+      "content": "<b>10%</b> <a href=showinfo:30013>核心</a>和<a href=showinfo:30028>作战扫描探针</a>伤害惩罚"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "type_id": 99472,
-  "name": "9-5 Receipt of Work",
-  "description": "Acknowledgment of receipt of work between 09:00 and 17:00 Universal Time. Credit on the ticket has been denied, despite confirmation of service and devotion.",
+  "name": "朝九晚五工作回执",
+  "description": "确认在宇宙标准时间09:00至17:00之间收到工作。尽管已确认服务周到且尽心尽力，但票据上的记分仍被拒绝了。",
   "volume": 1.0,
   "repackaged_volume": 1.0,
   "capacity": null,
